@@ -1,0 +1,152 @@
+:root {
+    --main-color: rgb(0, 90, 0);
+    --ui-color: rgb(238, 238, 238);
+    --ui-font-color: #444444;
+    --white-color: aliceblue;
+    --secondary-color: rgb(7, 214, 7);
+    --third-color: rgba(56, 56, 56, 0.555);
+}
+
+.sidebar {
+    padding-top: 1rem;
+    background-color: var(--ui-color);
+    width: 16.8rem;
+    height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: space-between; */
+    position: fixed;
+    bottom: 0;
+    overflow-y: auto;
+    font-size: 1.2rem;
+
+    a {
+        color: var(--ui-font-color);
+        font-weight: 600;
+
+        #caret,
+        .description {
+            padding-left: 0.5rem;
+        }
+    }
+
+    a:focus {
+        color: var(--ui-font-color);
+    }
+
+    a:hover {
+        color: var(--white-color);
+    }
+}
+
+.headers {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-bottom: 1.5rem;
+}
+
+.logos {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+}
+
+.logos img {
+    width: 5rem;
+}
+
+#kns-logo {
+    width: 5rem;
+}
+
+.texts {
+    margin-top: 0.5rem;
+    font-family: "bootstrap-icons";
+    font-size: 1rem;
+    letter-spacing: 0.2rem;
+    text-align: center;
+    color: var(--white-color);
+}
+
+.texts p {
+    margin: 0;
+    font-weight: 600;
+    color: var(--ui-font-color);
+}
+
+.nav-1 {
+    margin-top: 0.6rem;
+    display: flex;
+    gap: 1rem;
+}
+
+
+.nav-link:hover {
+    background-color: var(--third-color);
+    color: var(--white-color);
+}
+
+
+.secondary-color {
+    background-color: var(--secondary-color);
+
+    a {
+        padding: 0.7rem 1.7rem;
+        font-size: small;
+    }
+
+}
+
+.logout {
+    a {
+        padding: 0.7rem;
+    }
+}
+
+.main-content {
+    margin-left: 13.5rem;
+    padding: 1rem;
+    height: 100%;
+}
+
+
+
+.container {
+    height: 100dvh;
+    gap: 1rem;
+}
+
+
+.content {
+    margin-left: 250px;
+    /* Same as the sidebar width */
+    padding: 20px;
+    max-width: 69rem;
+}
+
+.main-content {
+    margin-left: 13.5rem;
+    padding: 1rem;
+    height: 100%;
+}
+
+.sub-menu {
+    background-color: var(--sub-menu);
+
+    a {
+        padding: 0.7rem 1.7rem;
+        font-size: 1rem;
+
+    }
+
+}
+
+#logout-btn {
+    background: none;
+    color: var(--ui-font-color);
+    font-weight: 600;
+    border: none;
+}

@@ -1,0 +1,117 @@
+:root {
+    --white-font: rgb(240, 240, 240);
+    --main-color: rgb(0, 90, 0);
+    --secondary-color: rgb(7, 214, 7);
+    --third-color: rgb(225, 250, 0);
+}
+
+body {
+    background-image: url("../images/books_background.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.filter {
+    width: 100%;
+    height: 100dvh;
+    background-color: rgba(214, 214, 214, 0.377);
+    animation: fadeIn 2s ease-in-out forwards;
+}
+
+.first-header {
+    position: absolute;
+    top: 10rem;
+    left: 2rem;
+    font-size: 6.5rem;
+    font-family: "Bebas Neue", sans-serif;
+    color: var(--white-font);
+
+    p {
+        letter-spacing: 1.2rem;
+    }
+}
+
+.second-header {
+    position: absolute;
+    top: 20rem;
+    left: 2.6rem;
+    font-size: 2.5rem;
+    font-family: "Bebas Neue", sans-serif;
+    color: var(--white-font);
+    animation: fadeIn 4s ease-in-out forwards;
+
+    p {
+        letter-spacing: 0.9rem;
+    }
+}
+
+.start-btn {
+    position: absolute;
+    top: 40rem;
+    left: 50%;
+    transform: translateX(-50%);
+    animation: fadeIn 3s ease-in-out forwards;
+
+    a {
+        text-decoration: none;
+        color: var(--white-font);
+    }
+
+    button {
+        color: var(--white-font);
+        /* Assuming this is set in your root */
+        background-color: rgb(15, 194, 15);
+        padding: 1rem;
+        border-radius: 1.3rem;
+        width: 13rem;
+        border: none;
+        outline: none;
+        font-size: 1.5rem;
+        font-weight: 600;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+        cursor: pointer;
+        transition: background-color 0.3s ease, transform 0.3s ease;
+    }
+
+    button:hover {
+        background-color: rgb(10, 160, 10);
+        transform: scale(1.05);
+    }
+
+    button:active {
+        transform: scale(0.97);
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    }
+
+}
+
+.logos {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 0.5rem;
+
+    img {
+        width: 6.5rem;
+    }
+
+
+}
+
+#kns-logo {
+    width: 6rem;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}

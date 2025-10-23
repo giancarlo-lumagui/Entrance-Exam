@@ -1,0 +1,21 @@
+:root {
+    --main-color: rgb(0, 90, 0);
+    --white-color: aliceblue;
+    --secondary-color: rgb(7, 214, 7);
+    --third-color: rgba(225, 250, 0, 0.555);
+}
+
+.btns {
+    display: flex;
+    justify-content: end;
+}
+
+.content-main {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+
+    .table {
+        margin: 0.5rem;
+    }
+}
